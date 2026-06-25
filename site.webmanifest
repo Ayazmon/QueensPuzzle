@@ -1,0 +1,14 @@
+{
+  "name": "Queens Puzzle: Crown Logic",
+  "short_name": "Queens Puzzle",
+  "description": "A free iOS logic puzzle — crown every color region, one queen per row and column, none touching.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d0b1e",
+  "theme_color": "#0d0b1e",
+  "icons": [
+    { "src": "assets/icons/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "assets/icons/icon-dark-1024.png", "sizes": "1024x1024", "type": "image/png", "purpose": "any" }
+  ]
+}

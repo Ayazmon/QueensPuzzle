@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d0b1e">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+
+<title>Queens Puzzle: Crown Logic — Color Grid Star Battle Brain Game</title>
+<meta name="description" content="Queens Puzzle: Crown Logic is a free iOS logic puzzle. Crown every color region — one queen per region, row and column, none touching. Play the free 5×5 demo, then climb the global leaderboard.">
+<meta name="keywords" content="queens puzzle, queens game, logic puzzle, color sudoku, star battle, crowns, brain teaser, nqueens, board game, daily puzzle">
+<link rel="canonical" href="https://ayazmon.github.io/QueensPuzzle/">
+
+<!-- iOS Smart App Banner: drives installs from Safari on iPhone -->
+<meta name="apple-itunes-app" content="app-id=6783742028">
+
+<!-- Icons / manifest -->
+<link rel="icon" type="image/png" href="assets/icons/favicon.png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Queens Puzzle: Crown Logic">
+<meta property="og:title" content="Queens Puzzle: Crown Logic — Color Grid Star Battle Brain Game">
+<meta property="og:description" content="A free iOS logic puzzle. Crown every color region, outwit the grid, and climb the global leaderboard. Play the free 5×5 demo right in your browser.">
+<meta property="og:url" content="https://ayazmon.github.io/QueensPuzzle/">
+<meta property="og:image" content="https://ayazmon.github.io/QueensPuzzle/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Queens Puzzle: Crown Logic">
+<meta name="twitter:description" content="A free iOS logic puzzle. Crown every color region and climb the global leaderboard. Try the free 5×5 demo.">
+<meta name="twitter:image" content="https://ayazmon.github.io/QueensPuzzle/assets/og-image.png">
+
+<link rel="preload" as="font" type="font/ttf" href="assets/fonts/Cinzel-Black.ttf" crossorigin>
+<link rel="preload" as="font" type="font/ttf" href="assets/fonts/Nunito-Regular.ttf" crossorigin>
+<link rel="stylesheet" href="styles.css">
+
+<!-- Structured data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Queens Puzzle: Crown Logic",
+  "operatingSystem": "iOS 15.0 or later",
+  "applicationCategory": "GameApplication",
+  "url": "https://ayazmon.github.io/QueensPuzzle/",
+  "downloadUrl": "https://apps.apple.com/app/id6783742028",
+  "installUrl": "https://apps.apple.com/app/id6783742028",
+  "description": "Queens Puzzle: Crown Logic is a free iOS logic puzzle. Place exactly one queen in every color region, one per row and column, with no two queens touching — every board has a single logical solution.",
+  "image": "https://ayazmon.github.io/QueensPuzzle/assets/og-image.png",
+  "screenshot": [
+    "https://ayazmon.github.io/QueensPuzzle/assets/shots/dark/01-one-per-color.png",
+    "https://ayazmon.github.io/QueensPuzzle/assets/shots/dark/05-leaderboard.png",
+    "https://ayazmon.github.io/QueensPuzzle/assets/shots/dark/06-statistics.png"
+  ],
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "author": { "@type": "Organization", "name": "Queens Puzzle" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "What is Queens Puzzle?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Queens Puzzle: Crown Logic is a free logic puzzle for iPhone. You place queens on a colorful grid so that every color region, every row, and every column has exactly one queen — and no two queens ever touch, not even diagonally." } },
+    { "@type": "Question", "name": "How do you solve a queens puzzle?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Use pure deduction. Each color region needs exactly one queen, only one queen may sit in any row or column, and queens cannot be adjacent (including diagonally). Start from forced single-cell regions, rule out their neighbors, and the rest follows logically — every board has one unique solution." } },
+    { "@type": "Question", "name": "Is Queens Puzzle free?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. Queens Puzzle is free to download and play. There are optional in-app purchases — coin packs and an ad-free upgrade — but every puzzle is fully playable for free." } },
+    { "@type": "Question", "name": "Does Queens Puzzle work offline?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. You can play anywhere without a connection. Your progress, scores, and leaderboard rank sync automatically the next time you are online." } },
+    { "@type": "Question", "name": "How is it different from Star Battle, N-Queens, and the LinkedIn Queens game?",
+      "acceptedAnswer": { "@type": "Answer", "text": "It blends them. Like Star Battle it uses color regions, and like the classic N-Queens problem you place non-attacking queens. Combined with the no-touch rule and exactly one queen per region, each board resolves to a single logical solution — no guessing required." } },
+    { "@type": "Question", "name": "How big do the boards get?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Boards start at 5×5 and grow as your skill improves — 6×6, 8×8, 10×10, 12×12 and beyond — so the challenge always scales with you." } }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{ "@context": "https://schema.org", "@type": "WebSite", "name": "Queens Puzzle: Crown Logic", "url": "https://ayazmon.github.io/QueensPuzzle/" }
+</script>
+</head>
+<body>
+
+<!-- Reusable Apple logo for App Store buttons is inlined below per-button -->
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Queens Puzzle home">
+      <img src="assets/icons/icon-dark-1024.png" alt="" width="30" height="30">
+      <span>Queens Puzzle</span>
+    </a>
+    <nav class="links" aria-label="Primary">
+      <a href="#how">How to Play</a>
+      <a href="#demo">Play Demo</a>
+      <a href="#features">Features</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="appstore-btn" href="https://apps.apple.com/app/id6783742028" aria-label="Download Queens Puzzle on the App Store">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.365 1.43c0 1.14-.49 2.27-1.18 3.08-.74.9-1.99 1.57-3.04 1.57-.12 0-.24-.01-.31-.03-.01-.06-.04-.22-.04-.39 0-1.15.57-2.27 1.21-2.98.8-.94 2.14-1.64 3.25-1.68.03.13.04.28.04.43zM20.93 17.14c-.03.07-.46 1.58-1.52 3.12-.93 1.35-1.89 2.69-3.41 2.71-1.49.03-1.97-.88-3.67-.88s-2.23.85-3.64.91c-1.47.06-2.59-1.46-3.52-2.81-1.91-2.76-3.37-7.8-1.41-11.21.97-1.69 2.71-2.76 4.59-2.79 1.44-.03 2.8.97 3.68.97.88 0 2.52-1.2 4.25-1.02.72.03 2.76.29 4.07 2.2-.1.07-2.43 1.42-2.41 4.24.03 3.37 2.95 4.49 2.99 4.5z"/></svg>
+        <span class="lines"><small>Download on the</small><b>App Store</b></span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-copy">
+        <img class="hero-icon" src="assets/icons/icon-dark-1024.png" alt="Queens Puzzle app icon" width="84" height="84">
+        <h1>Queens Puzzle: Crown Logic
+          <span class="sub">The color-grid star battle brain game</span>
+        </h1>
+        <p class="hook">Crown every color region, outwit the grid, and climb the global leaderboard. Fresh logic puzzles to sharpen your brain — how fast can you solve today's board?</p>
+        <div class="cta-row">
+          <a class="appstore-btn" href="https://apps.apple.com/app/id6783742028" aria-label="Download Queens Puzzle on the App Store">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.365 1.43c0 1.14-.49 2.27-1.18 3.08-.74.9-1.99 1.57-3.04 1.57-.12 0-.24-.01-.31-.03-.01-.06-.04-.22-.04-.39 0-1.15.57-2.27 1.21-2.98.8-.94 2.14-1.64 3.25-1.68.03.13.04.28.04.43zM20.93 17.14c-.03.07-.46 1.58-1.52 3.12-.93 1.35-1.89 2.69-3.41 2.71-1.49.03-1.97-.88-3.67-.88s-2.23.85-3.64.91c-1.47.06-2.59-1.46-3.52-2.81-1.91-2.76-3.37-7.8-1.41-11.21.97-1.69 2.71-2.76 4.59-2.79 1.44-.03 2.8.97 3.68.97.88 0 2.52-1.2 4.25-1.02.72.03 2.76.29 4.07 2.2-.1.07-2.43 1.42-2.41 4.24.03 3.37 2.95 4.49 2.99 4.5z"/></svg>
+            <span class="lines"><small>Download on the</small><b>App Store</b></span>
+          </a>
+          <a class="btn-ghost" href="#demo">▶ Play the free demo</a>
+        </div>
+        <div class="meta">
+          <span><b>Free</b> to play</span>
+          <span><b>Pure logic</b> — no guessing</span>
+          <span><b>38</b> languages</span>
+        </div>
+      </div>
+      <div class="hero-shot">
+        <img src="assets/shots/dark/01-one-per-color.png" alt="Queens Puzzle gameplay: a colorful 5×5 grid with one white crown queen placed in each color region" width="330" height="716" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEO -->
+  <section id="video">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">See it in action</p>
+        <h2>A 30-second look</h2>
+        <p>Place queens, earn points, and watch the boards grow level after level.</p>
+      </div>
+      <div class="video-wrap">
+        <video controls preload="metadata" playsinline poster="assets/video/poster.jpg" width="380" height="824">
+          <source src="assets/video/preview.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW TO PLAY -->
+  <section id="how">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">How it works</p>
+        <h2>Simple to learn, tricky to master</h2>
+        <p>Every board is a colorful grid split into distinct color regions. Three rules, one solution.</p>
+      </div>
+      <div class="rules">
+        <article class="rule">
+          <img src="assets/shots/dark/01-one-per-color.png" alt="Rule one: one queen per color region" loading="lazy">
+          <div><p class="n">RULE 01</p><h3>One queen per color</h3><p>Place exactly one queen in every color region — no more, no less.</p></div>
+        </article>
+        <article class="rule">
+          <img src="assets/shots/dark/02-row-column.png" alt="Rule two: one queen per row and per column" loading="lazy">
+          <div><p class="n">RULE 02</p><h3>One per row &amp; column</h3><p>Only one queen may sit in any given row, and only one in any column.</p></div>
+        </article>
+        <article class="rule">
+          <img src="assets/shots/dark/03-no-touch.png" alt="Rule three: queens cannot touch, even diagonally" loading="lazy">
+          <div><p class="n">RULE 03</p><h3>Queens can't touch</h3><p>No two queens may be neighbors — not horizontally, vertically, or diagonally.</p></div>
+        </article>
+        <article class="rule">
+          <img src="assets/shots/dark/04-logic.png" alt="Solve every board with pure logic — one unique solution" loading="lazy">
+          <div><p class="n">PURE LOGIC</p><h3>One solution, no luck</h3><p>Every board is uniquely solvable by deduction alone. Boards grow from 5×5 to 12×12 as you improve.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE DEMO -->
+  <section id="demo">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Try it now</p>
+        <h2>Play a real 5×5 board</h2>
+        <p>Tap a square to place or remove a queen. Get a feel for it right here — no download needed.</p>
+      </div>
+      <div class="demo-panel">
+        <div id="demo-board" role="grid" aria-label="Interactive 5 by 5 Queens Puzzle demo board"></div>
+        <p id="demo-status" class="demo-status" role="status" aria-live="polite">Place one queen in each color — one per row and column, none touching.</p>
+        <div class="demo-actions">
+          <button id="demo-reset" class="btn-ghost" type="button">↺ Reset board</button>
+        </div>
+        <div id="demo-win-cta" class="demo-win-cta">
+          <a class="appstore-btn" href="https://apps.apple.com/app/id6783742028" aria-label="Get the full game on the App Store">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.365 1.43c0 1.14-.49 2.27-1.18 3.08-.74.9-1.99 1.57-3.04 1.57-.12 0-.24-.01-.31-.03-.01-.06-.04-.22-.04-.39 0-1.15.57-2.27 1.21-2.98.8-.94 2.14-1.64 3.25-1.68.03.13.04.28.04.43zM20.93 17.14c-.03.07-.46 1.58-1.52 3.12-.93 1.35-1.89 2.69-3.41 2.71-1.49.03-1.97-.88-3.67-.88s-2.23.85-3.64.91c-1.47.06-2.59-1.46-3.52-2.81-1.91-2.76-3.37-7.8-1.41-11.21.97-1.69 2.71-2.76 4.59-2.79 1.44-.03 2.8.97 3.68.97.88 0 2.52-1.2 4.25-1.02.72.03 2.76.29 4.07 2.2-.1.07-2.43 1.42-2.41 4.24.03 3.37 2.95 4.49 2.99 4.5z"/></svg>
+            <span class="lines"><small>Get the full game</small><b>App Store</b></span>
+          </a>
+          <button id="demo-again" class="btn-ghost" type="button">Play again</button>
+        </div>
+        <p class="demo-hint">Hint: a cell with a single color region must hold a queen — and nothing can touch it.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">More than a puzzle</p>
+        <h2>Everything you need to keep climbing</h2>
+      </div>
+      <div class="grid cols-3">
+        <div class="card"><div class="ico">🏆</div><h3>Global leaderboard</h3><p>Compete on weekly and all-time rankings. Faster, cleaner solves score more — watch your rank rise in real time.</p></div>
+        <div class="card"><div class="ico">📈</div><h3>Detailed statistics</h3><p>Track win streaks, first-try rate, best times, queens placed and more. Your personal record of every board you've cracked.</p></div>
+        <div class="card"><div class="ico">🔥</div><h3>Win streaks &amp; scoring</h3><p>Chain clean wins for streak bonuses and milestone rewards. Every solved board moves you up the board.</p></div>
+        <div class="card"><div class="ico">🎁</div><h3>Daily rewards &amp; coins</h3><p>Log in for daily coins and a free hint. Spend coins on hints when a board gets tough.</p></div>
+        <div class="card"><div class="ico">👑</div><h3>Collectible queen styles</h3><p>Unlock and equip cosmetic crowns — from Classic and Frost to Gold — and make the board your own.</p></div>
+        <div class="card"><div class="ico">🌗</div><h3>Light &amp; dark themes</h3><p>A clean, colorful design that's easy on the eyes, in 38 languages, that plays beautifully offline.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="screenshots">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Take a look</p>
+        <h2>Screenshots</h2>
+      </div>
+      <div class="gallery">
+        <img src="assets/shots/dark/01-one-per-color.png" alt="One queen per color region on a 5×5 board" loading="lazy" width="240" height="521">
+        <img src="assets/shots/dark/02-row-column.png" alt="One queen per row and column" loading="lazy" width="240" height="521">
+        <img src="assets/shots/dark/03-no-touch.png" alt="Queens cannot touch, even diagonally" loading="lazy" width="240" height="521">
+        <img src="assets/shots/dark/04-logic.png" alt="Solve every board with pure logic" loading="lazy" width="240" height="521">
+        <img src="assets/shots/dark/05-leaderboard.png" alt="Global weekly and all-time leaderboard" loading="lazy" width="240" height="521">
+        <img src="assets/shots/dark/06-statistics.png" alt="Detailed gameplay statistics" loading="lazy" width="240" height="521">
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY -->
+  <section id="why">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Why you'll love it</p>
+        <h2>A fresh brain workout, whenever you want one</h2>
+      </div>
+      <div class="grid cols-4">
+        <div class="card"><h3>Pure logic</h3><p>No luck — every board has exactly one solution you can reason out.</p></div>
+        <div class="card"><h3>Quick to pick up</h3><p>Learn the rules in seconds; stay for boards that scale to 12×12 and beyond.</p></div>
+        <div class="card"><h3>Relaxing yet sharp</h3><p>Clean, colorful, satisfying — a calm challenge that still makes you think.</p></div>
+        <div class="card"><h3>Always fresh</h3><p>A hand-crafted teaching arc plus endless generated puzzles after.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Questions</p>
+        <h2>Frequently asked</h2>
+      </div>
+      <div class="faq">
+        <details><summary>What is Queens Puzzle?</summary><p>Queens Puzzle: Crown Logic is a free logic puzzle for iPhone. You place queens on a colorful grid so that every color region, every row, and every column has exactly one queen — and no two queens ever touch, not even diagonally.</p></details>
+        <details><summary>How do you solve a queens puzzle?</summary><p>Use pure deduction. Each color region needs exactly one queen, only one queen may sit in any row or column, and queens cannot be adjacent (including diagonally). Start from forced single-cell regions, rule out their neighbors, and the rest follows — every board has one unique solution.</p></details>
+        <details><summary>Is Queens Puzzle free?</summary><p>Yes. Queens Puzzle is free to download and play. There are optional in-app purchases — coin packs and an ad-free upgrade — but every puzzle is fully playable for free.</p></details>
+        <details><summary>Does it work offline?</summary><p>Yes. You can play anywhere without a connection. Your progress, scores, and leaderboard rank sync automatically the next time you're online.</p></details>
+        <details><summary>How is it different from Star Battle, N-Queens, and the LinkedIn Queens game?</summary><p>It blends them. Like Star Battle it uses color regions, and like the classic N-Queens problem you place non-attacking queens. Combined with the no-touch rule and exactly one queen per region, each board resolves to a single logical solution — no guessing required.</p></details>
+        <details><summary>How big do the boards get?</summary><p>Boards start at 5×5 and grow as your skill improves — 6×6, 8×8, 10×10, 12×12 and beyond — so the challenge always scales with you.</p></details>
+        <details><summary>What devices are supported?</summary><p>Queens Puzzle runs on iPhone with iOS 15.0 or later.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="final-cta">
+    <div class="wrap">
+      <div class="panel">
+        <h2>Place your first queen</h2>
+        <p>Download Queens Puzzle, solve today's board, and see how high you can climb.</p>
+        <a class="appstore-btn" href="https://apps.apple.com/app/id6783742028" aria-label="Download Queens Puzzle on the App Store">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.365 1.43c0 1.14-.49 2.27-1.18 3.08-.74.9-1.99 1.57-3.04 1.57-.12 0-.24-.01-.31-.03-.01-.06-.04-.22-.04-.39 0-1.15.57-2.27 1.21-2.98.8-.94 2.14-1.64 3.25-1.68.03.13.04.28.04.43zM20.93 17.14c-.03.07-.46 1.58-1.52 3.12-.93 1.35-1.89 2.69-3.41 2.71-1.49.03-1.97-.88-3.67-.88s-2.23.85-3.64.91c-1.47.06-2.59-1.46-3.52-2.81-1.91-2.76-3.37-7.8-1.41-11.21.97-1.69 2.71-2.76 4.59-2.79 1.44-.03 2.8.97 3.68.97.88 0 2.52-1.2 4.25-1.02.72.03 2.76.29 4.07 2.2-.1.07-2.43 1.42-2.41 4.24.03 3.37 2.95 4.49 2.99 4.5z"/></svg>
+          <span class="lines"><small>Download on the</small><b>App Store</b></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="#top"><img src="assets/icons/icon-dark-1024.png" alt="" width="26" height="26"><span>Queens Puzzle</span></a>
+      <small>© 2026 Queens Puzzle. Not affiliated with Apple Inc.</small>
+    </div>
+    <nav class="links" aria-label="Footer">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Use</a>
+      <a href="mailto:support@monolithgw.com">Support</a>
+      <a href="https://apps.apple.com/app/id6783742028">App Store</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="demo.js" defer></script>
+</body>
+</html>
